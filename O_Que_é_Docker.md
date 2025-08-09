@@ -2,7 +2,7 @@
 
 Imagine que você tem um projeto (por exemplo, um site em Java ou Python) e ele precisa de várias coisas para rodar:
 
-- Versão certa do Java/Python  
+- Versão certa do Java/Python ou qualquer outra linguagem.
 - Banco de dados configurado  
 - Bibliotecas específicas  
 - Sistema operacional compatível  
